@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+  --laranja-claro: #1e8b1e;
+  --marro: #803818;
+  --laranja-esmeralda: #00ff00;
+  --laranja-diamante: #00a2ff;
+  --laranja-ne: #2b2121;
+  --azul: #00ffea;
+}
+
+.menu-acessibilidade{
+  position: fixed;
+  top:2rem;
+  right:20px;
+  z-index: 1000;
+}
+
+.rotacao-botao{
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade{
+    margin-top:10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button{
+    margin-bottom: 5px;
+}
+
+.apresenta-lista{
+    display: none;
+}
+
+body {
+  font-size: 1rem;
+  font-family: 'Montserrat';
+}
+
+header {
+  background-color: #ffffff;
+}
+
+
+section {
+  padding-bottom: 5rem;
+}
+
+.btn.btn-primary.fw-bold {
+  color: #ffffffff;
+  font-weight: 600;
+  background-image: linear-gradient(45deg, #125a5aff, #154261ff, #125a5aff, #154564ff);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+.btn.btn-primary.fw-bold:hover {
+  color: #000000ff;
+  background-image: linear-gradient(45deg, #28cacaff, #2c87c4ff, #28cacaff, #2c87c4ff);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+.nav-link.inicio {
+  color: var(--laranja-esmeralda);
+  font-weight: 600;
+}
+
+.nav-link.inicio:hover {
+  color: #ffffff;
+  background-image: linear-gradient(180deg, #00ff15, #006d09, #00ff15, #006d09, #00ff15, #006d09, #00ff15, #63ff70);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+.nav-link.galeria {
+  color: var(--laranja-diamante);
+  font-weight: 600;
+}
+
+.nav-link.galeria:hover {
+  color: #ffffff;
+  background-image: linear-gradient(180deg, #6250ff, #1900ff, #6250ff, #1900ff, #6250ff, #1900ff, #6250ff, #1900ff);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+.nav-link.contato {
+  color: var(--laranja-ne);
+  font-weight: 600;
+}
+
+.nav-link.contato:hover {
+  color: #ffffff;
+  background-image: linear-gradient(180deg, #080808, #555555, #080808, #555555, #080808, #555555, #080808, #555555);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+
+.nav-link:hover {
+  color: #ffffff;
+  background-image: linear-gradient(180deg, #6250ff, #1900ff, #6250ff, #1900ff, #6250ff, #1900ff, #6250ff, #1900ff);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient-nav-link 10s linear infinite;
+  border: none;
+  font-weight: bold;
+  border-radius: 80px;
+}
+
+@keyframes gradient-nav-link {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+.btn-acessibilidade {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+}
+
+.btn-acessibilidade:hover {
+  background-color: transparent;
+  border: none;
+}
+
+#acessibilidade img {
+  width: 80px;
+  height: auto;
+}
+
+
+.inicio-fundo {
+    /* aula 3 */
+    background-image: url('img/4965007.jpg');
+    /* Substitua pelo caminho da sua imagem */
+    background-size: cover;
+    background-position: right;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+/* posicionamento para a imagem à direita */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+
+.botao-inicio {
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+  background-image: linear-gradient(45deg, #188080, #154261ff, #188080, #154564ff);
+  background-size: 400% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s ease infinite;
+  border: none;
+  font-weight: bold;
+  color: #00001dff;
+}
+
+.botao-inicio:hover {
+  background-image: linear-gradient(45deg, #001affff, #00ffff, #001affff, #00ffff);
+  background-size: 400% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s ease infinite;
+  border: none;
+  font-weight: bold;
+}
+
+.display-4 {
+  
+  
+    text-shadow: -5px 5px var(--azul);
+
+}
+
+
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/flor.png') top right no-repeat,
+        url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 280px 280px;
+    /* Ajuste o tamanho conforme necessário */
+}
+
+#tropicalia .container {
+    display: flex;
+  align-items: center;
+  justify-content: center;
+    position: relative;
+    z-index: 1;
+    /* Garante que o conteúdo fica acima das imagens do background */
+}
+
+
+
+.galeria1 {
+  text-align: center;
+  background-image: linear-gradient(45deg, #00ff15, #00b90f);
+  background-size: 100% 400%;
+  background-position: 0% 0%;
+  animation: gradient 5s linear infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.h2contato{
+  background-image: linear-gradient(45deg, #92ff84ff);
+}
+
+h2 {
+  font-family: 'Lemon', serif;
+  font-size: 2.5em;
+  font-style: normal;
+  background-image: linear-gradient(45deg, #00b90f);
+  background-size: 400% 400%;
+  background-position: 0% 0%;
+  animation: gradient 8s ease infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+#galeria {
+  background-color: #FAF4F4;
+  border-radius: 80px;
+}
+
+
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+    background-size: 250px 250px;
+}
+
+#contato {
+    background-image: url('img/4965007.jpg');
+    border-radius: 80px;
+    background-size: cover;
+    padding: 4rem 0;
+    /* Espaçamento interno para a seção de contato */
+
+}
+
+.formulario {
+    background-image: url('img/terra.jpg');
+    padding: 2rem;
+    /* Espaçamento interno dentro do formulário */
+    border-radius: 10px;
+    /* Borda arredondada para o formulário */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Sombra suave para destacar o formulário */
+    font-weight: bold;
+}
+
+.form-group {
+    color: #ffffffff;
+   
+}
+
+.formulario button {
+  background-image: linear-gradient(45deg, #803818, #1e8b1e, #803818, #1e8b1e);
+  background-size: 400% 400%;
+  background-position: 0% 0%;
+  animation: gradient 10s ease infinite;
+  border: none;
+  font-weight: bold;
+}
+
+.formulario button:hover {
+  background-image: linear-gradient(45deg, #000000, #899187, #000000, #899187);
+  background-size: 400% 400%;
+  background-position: 0% 0%;
+  animation: gradient 10s ease infinite;
+  border: none;
+  font-weight: bold;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+
+
+.form-control {
+    background-color: #F1EDEF;
+}
+
+
+
+.gallery {
+    background-color: #FAF4F4;
+    text-align: center;
+  margin: 0 auto;
+  width: auto;
+  max-width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 3rem;
+  --size: 150px;
+  --gap: 0.2rem;
+  --grid-cols: var(--size) var(--size) var(--size);
+  --grid-rows: var(--size) var(--size) var(--size);
+  --size-hover: calc(var(--size) * 2);
+  --size-not-hover: calc(var(--size) / 2);
+  --speed: 500ms;
+  display: grid;
+  grid-template-columns: var(--grid-cols);
+  transition: var(--speed) ease-in-out;
+  gap: var(--gap);
+  padding-top: 0;
+}
+
+
+
+
+.gallery>div {
+  height: fit-content;
+  display: grid;
+  grid-template-rows: var(--grid-rows);
+  gap: var(--gap);
+  transition: var(--gap) ease-in-out;
+}
+
+.gallery img {
+  margin: 10px;
+  border-radius: 20px; /* ajuste o valor para a borda arredondada desejada */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    
+
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(100%);
+  transition: filter var(--speed);
+}
+
+.gallery img:hover {
+  filter: sepia(0);
+}
+
+.gallery:has(>div:nth-child(1):hover) {
+  --grid-cols: var(--size-hover) var(--size-not-hover) var(--size-not-hover);
+}
+
+.gallery:has(>div:nth-child(2):hover) {
+  --grid-cols: var(--size-not-hover) var(--size-hover) var(--size-not-hover);
+}
+
+.gallery:has(>div:nth-child(3):hover) {
+  --grid-cols: var(--size-not-hover) var(--size-not-hover) var(--size-hover);
+}
+
+.gallery>div:has(>img:nth-child(1):hover) {
+  --grid-rows: var(--size-hover) var(--size-not-hover) var(--size-not-hover);
+}
+
+.gallery>div:has(>img:nth-child(2):hover) {
+  --grid-rows: var(--size-not-hover) var(--size-hover) var(--size-not-hover);
+}
+
+.gallery>div:has(>img:nth-child(3):hover) {
+  --grid-rows: var(--size-not-hover) var(--size-not-hover) var(--size-hover);
+}
+
+.opcoes-acessibilidade img[src*="-"] {
+  margin-top: -39px; /* ajuste o valor */
+}
+
+
+.opcoes-acessibilidade button {
+  padding: 10;
+  margin: 10;
+  width: 40px; /* ajuste o tamanho do botão */
+  height: 40px; /* ajuste o tamanho do botão */
+}
+
+.opcoes-acessibilidade button {
+  margin-bottom: 0px; /* ajuste o espaçamento entre os botões */
+}
+
+.menu-acessibilidade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
